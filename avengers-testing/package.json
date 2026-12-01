@@ -1,0 +1,24 @@
+{
+  "name": "calidad_software_chico_eidan",
+  "version": "1.0.0",
+  "description": "Este repositorio tiene como objetivo presentar conceptos básicos sobre la calidad de software, con especial enfoque en la validación de aplicaciones mediante pruebas unitarias y pruebas end-to-end (E2E).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: Hello Word Avengers\" && exit 1",
+    "saludo": "echo \"Saludo : Hello Word Avengers desde package.json\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mc-Eidan/calidad_software_Chico_Eidan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mc-Eidan/calidad_software_Chico_Eidan/issues"
+  },
+  "homepage": "https://github.com/Mc-Eidan/calidad_software_Chico_Eidan#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
