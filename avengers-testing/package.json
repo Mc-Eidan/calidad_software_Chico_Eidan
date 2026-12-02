@@ -4,7 +4,7 @@
   "description": "Este repositorio tiene como objetivo presentar conceptos básicos sobre la calidad de software, con especial enfoque en la validación de aplicaciones mediante pruebas unitarias y pruebas end-to-end (E2E).",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: Hello Word Avengers\" && exit 1",
+    "test": "jest",
     "saludo": "echo \"Saludo : Hello Word Avengers desde package.json\""
   },
   "repository": {

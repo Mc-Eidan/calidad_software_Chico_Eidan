@@ -7,4 +7,4 @@ function calcularEnergia( energiaInicial,
   return energiaRestante; 
 };
 
-module.exports = calcularEnergia;
+module.exports = {calcularEnergia};
